@@ -20,10 +20,11 @@
   "vars": {
     "CONTACT_TO": "caiqueazevedu@gmail.com",
     "CONTACT_FROM": "site@caiqueazevedo.com.br",
-    "NEXT_PUBLIC_TURNSTILE_SITE_KEY": "",
+    "NEXT_PUBLIC_TURNSTILE_SITE_KEY": "0x4AAAAAAGkeEonvBArdvIgn",
   },
 
   "routes": [
+    { "pattern": "caiqueazevedo.com.br", "custom_domain": true },
     { "pattern": "www.caiqueazevedo.com.br", "custom_domain": true },
     { "pattern": "open-source.caiqueazevedo.com.br", "custom_domain": true },
   ],
