@@ -16,9 +16,17 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
-        source: "/:path*",
+        source: "/",
         has: onApex,
-        destination: `${site.url}/:path*`,
+        missing: [...onWww, ...onOpenSource],
+        destination: `${site.url}/`,
+        permanent: true,
+      },
+      {
+        source: "/:path+",
+        has: onApex,
+        missing: [...onWww, ...onOpenSource],
+        destination: `${site.url}/:path+`,
         permanent: true,
       },
       { source: "/", destination: `/${routing.defaultLocale}`, permanent: false },
