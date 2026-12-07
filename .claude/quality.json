@@ -33,7 +33,7 @@
     "Usar sempre `corepack pnpm`, nunca `pnpm` direto: packageManager pinado em pnpm@11.1.2.",
     "`typecheck` depende dos tipos gerados em `.next/types` (LayoutProps, next/root-params): rode `next build` ou `next typegen` antes num clone limpo.",
     "`test:run` roda `vitest run --coverage`; sem arquivos de teste ele falha por design (nao usar --passWithNoTests).",
-    "Build do OpenNext (`preview`/`deploy`) e oficialmente suportado so em Linux; no Windows o `.npmrc` com node-linker=hoisted contorna o EPERM de symlink. Deploy real e via GitHub Actions.",
+    "Build do OpenNext (`preview`/`deploy`) e oficialmente suportado so em Linux; no Windows ele falha com EPERM ao criar symlink em copyTracedFiles, porque o tracer do `next build` resolve pelos caminhos de `node_modules/.pnpm`. O contorno e `nodeLinker: hoisted` no **pnpm-workspace.yaml** (pnpm 11 nao le mais config do `.npmrc`: confira com `corepack pnpm config get nodeLinker`), e depois `pnpm install` + limpar `.next` e `.open-next`, senao o trace antigo continua apontando pro `.pnpm`. Deploy real e via GitHub Actions.",
     "O binding `send_email` fala com a Cloudflare mesmo em `next dev`; enquanto o dominio nao estiver onboarded em Email Service, POST /api/contact responde 502 {error:'email'} (comportamento esperado, nao bug).",
     "Tailwind 4 varre o repo inteiro por classes; `.wrangler/` precisa ficar no .gitignore e em `@source not` no globals.css, senao o Turbopack quebra lendo o sqlite travado do miniflare."
   ]

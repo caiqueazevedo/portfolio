@@ -10,10 +10,17 @@ const withNextIntl = createNextIntlPlugin();
 const LOCALE = `:locale(${routing.locales.join("|")})`;
 const onWww = [{ type: "host" as const, value: site.host }];
 const onOpenSource = [{ type: "host" as const, value: site.openSource.host }];
+const onApex = [{ type: "host" as const, value: site.apex.host }];
 
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      {
+        source: "/:path*",
+        has: onApex,
+        destination: `${site.url}/:path*`,
+        permanent: true,
+      },
       { source: "/", destination: `/${routing.defaultLocale}`, permanent: false },
       {
         source: `/${LOCALE}/open-source`,
