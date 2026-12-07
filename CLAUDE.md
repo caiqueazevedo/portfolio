@@ -126,3 +126,34 @@ daria falso positivo na raiz do subdomínio.
 `open-source.caiqueazevedo.com.br/pt/work`, que não existe; ou a home do subdomínio se comporta
 como se fosse a home do `www`. Coberto por `lib/urls.test.ts` e
 `components/features/breadcrumb.test.tsx`.
+
+### O `has` de host é regex **não-ancorada**, então toda regra do apex precisa excluir os outros hosts
+
+`{ type: "host", value: "caiqueazevedo.com.br" }` não significa "este host". O valor vira regex e
+o casamento é parcial, com os `.` valendo como curinga — o apex é sufixo de `www.…` e de
+`open-source.…`, então uma regra escrita só com `has` pega os três. Foi o que derrubou o site na
+v0.2.0: o `www` passou a redirecionar para si mesmo em loop e o subdomínio ia parar no `www`. Os
+`onWww` e `onOpenSource` nunca sofreram disso por acidente de comprimento — são os hosts mais
+longos, e nenhum outro os contém.
+
+Por isso as regras do apex levam `missing: [...onWww, ...onOpenSource]`. Isso vale tanto se o
+casamento for ancorado quanto parcial, e a documentação do Next não diz qual é — não troque por
+um `^…$` achando que resolve sozinho.
+
+Na mesma regra: `source: "/:path*"` com destino absoluto **não** substitui o parâmetro quando ele
+casa zero segmentos, e o `Location` sai com o literal `/:path*`. Daí o par `/` e `/:path+`, onde
+o `+` exige ao menos um segmento.
+
+**Sintoma quando violada:** o `www` responde 308 para ele mesmo, ou a raiz do apex manda o
+navegador para `https://www.caiqueazevedo.com.br/:path*`.
+
+### Rewrite de subdomínio só se verifica em produção; `next dev` não aplica
+
+Os `redirects()` o dev server aplica, e dá para exercitá-los com `curl -H "Host: …"` contra o
+`localhost:3000` — é a checagem de trinta segundos que teria evitado a v0.2.0, e ela é
+obrigatória antes de mexer em `redirects()`. Já o rewrite `beforeFiles` com `has` de host **não**
+roda no `next dev`: `open-source.caiqueazevedo.com.br/pt` devolve 404 local e 200 no worker, com
+o mesmo `next.config.ts`.
+
+**Sintoma quando violada:** alguém abre um bug de 404 no subdomínio, ou — pior — "conserta" um
+rewrite que já estava certo, perseguindo um sintoma que só existe no dev server.
