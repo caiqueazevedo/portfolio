@@ -92,44 +92,13 @@
     "en": "English"
   },
   "hero": {
-    "title": "Caique Azevedo",
-    "statement": "Eu construo sistemas inteiros que saem do slide e entram em produção.",
-    "lead": "Web, mobile e backend serverless. Do login ao deploy, com a disciplina de quem opera o que constrói.",
-    "cta": "Vamos criar →",
-    "sticker": "Available for new projects",
-    "portrait": "Seu retrato — P&B",
-    "paperLine1": "código",
-    "paperLine2": "produto",
-    "paperLine3": "produção"
+    "lead": "Web, mobile e backend serverless. Do login ao deploy, com a disciplina de quem opera o que constrói."
   },
   "services": {
     "title": "Serviços"
   },
-  "works": {
-    "title": "Trabalhos selecionados",
-    "all": "Todos",
-    "open": "Abrir case"
-  },
-  "stats": {
-    "production": "Em produção",
-    "systems": "Sistemas no portfólio",
-    "years": "Anos programando",
-    "reply": "Tempo de resposta"
-  },
   "approach": {
     "title": "Como eu trabalho"
-  },
-  "footer": {
-    "ctaLine1": "Vamos criar",
-    "ctaLine2": "algo real.",
-    "talk": "Fale comigo",
-    "form": "Formulário →",
-    "social": "Redes",
-    "github": "GitHub",
-    "linkedin": "LinkedIn",
-    "email": "E-mail",
-    "sticker": "make it bold.",
-    "rights": "© {year} Caique Azevedo"
   },
   "work": {
     "metaTitle": "Cases",
@@ -137,12 +106,6 @@
     "kicker": "Cases",
     "title": "Seis sistemas, um responsável.",
     "lead": "Cada um eu desenhei e construí. Três estão em produção hoje.",
-    "filter": "Status",
-    "all": "Todos",
-    "featured": "Em destaque",
-    "others": "Outros sistemas",
-    "empty": "Nenhum case com esse status.",
-    "count": "{count} cases",
     "stats": {
       "production": "Em produção",
       "systems": "Sistemas",
@@ -155,10 +118,6 @@
     "year": "Ano",
     "stack": "Stack",
     "surfaces": "Superfícies",
-    "live": "Ao vivo",
-    "repo": "Código",
-    "cta": "Quero algo assim →",
-    "next": "Próximo:",
     "nextLabel": "Próximo case",
     "hero": "Imagem principal do projeto",
     "status": {
@@ -180,23 +139,14 @@
     "experience": "Experiência",
     "stack": "Stack",
     "present": "atual",
-    "portrait": "Retrato — P&B",
-    "sticker": "opero o que construo"
+    "portrait": "Retrato — P&B"
   },
   "contact": {
     "metaTitle": "Contato",
     "metaDescription": "Fale comigo sobre seu próximo sistema.",
-    "titleStart": "Vamos",
-    "titleAccent": "criar",
-    "titleEnd": "algo real.",
     "lead": "Me conta o que você precisa: produto novo, backend, login, app. Retorno em até 48h.",
     "statReply": "48h",
-    "statReplyLabel": "Tempo de resposta",
-    "statShipped": "03",
-    "statShippedLabel": "Produtos em produção",
-    "sticker": "hello — remoto, worldwide",
     "formTitle": "Fale comigo ✱",
-    "backHome": "← Início",
     "form": {
       "name": "Nome",
       "namePlaceholder": "Seu nome",
@@ -223,7 +173,6 @@
     "kicker": "Código aberto",
     "title": "Efeitos pra copiar.",
     "lead": "Experimentos isolados, em HTML, CSS e JS puros. Cada um roda ao vivo aqui e o código está do lado, pra copiar e usar.",
-    "sticker": "copie à vontade",
     "liveDemo": "demo ao vivo",
     "fullscreen": "Abrir em tela cheia",
     "copy": "Copiar",

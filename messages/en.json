@@ -90,44 +90,13 @@
     "en": "English"
   },
   "hero": {
-    "title": "Caique Azevedo",
-    "statement": "I build whole systems that leave the slide and ship to production.",
-    "lead": "Web, mobile and serverless backends. From login to deploy, with the discipline of someone who operates what they build.",
-    "cta": "Let's build →",
-    "sticker": "Available for new projects",
-    "portrait": "Your portrait — B&W",
-    "paperLine1": "code",
-    "paperLine2": "product",
-    "paperLine3": "production"
+    "lead": "Web, mobile and serverless backends. From login to deploy, with the discipline of someone who operates what they build."
   },
   "services": {
     "title": "Services"
   },
-  "works": {
-    "title": "Selected work",
-    "all": "All",
-    "open": "Open case"
-  },
-  "stats": {
-    "production": "In production",
-    "systems": "Systems in the portfolio",
-    "years": "Years coding",
-    "reply": "Reply time"
-  },
   "approach": {
     "title": "How I work"
-  },
-  "footer": {
-    "ctaLine1": "Let's build",
-    "ctaLine2": "something real.",
-    "talk": "Talk to me",
-    "form": "Form →",
-    "social": "Elsewhere",
-    "github": "GitHub",
-    "linkedin": "LinkedIn",
-    "email": "Email",
-    "sticker": "make it bold.",
-    "rights": "© {year} Caique Azevedo"
   },
   "work": {
     "metaTitle": "Work",
@@ -135,12 +104,6 @@
     "kicker": "Work",
     "title": "Six systems, one owner.",
     "lead": "I designed and built each one. Three are in production today.",
-    "filter": "Status",
-    "all": "All",
-    "featured": "Featured",
-    "others": "Other systems",
-    "empty": "No case with this status.",
-    "count": "{count} cases",
     "stats": {
       "production": "In production",
       "systems": "Systems",
@@ -153,10 +116,6 @@
     "year": "Year",
     "stack": "Stack",
     "surfaces": "Surfaces",
-    "live": "Live",
-    "repo": "Code",
-    "cta": "I want one of these →",
-    "next": "Next:",
     "nextLabel": "Next case",
     "hero": "Main project image",
     "status": {
@@ -178,23 +137,14 @@
     "experience": "Experience",
     "stack": "Stack",
     "present": "present",
-    "portrait": "Portrait — B&W",
-    "sticker": "i operate what i build"
+    "portrait": "Portrait — B&W"
   },
   "contact": {
     "metaTitle": "Contact",
     "metaDescription": "Talk to me about your next system.",
-    "titleStart": "Let's",
-    "titleAccent": "build",
-    "titleEnd": "something real.",
     "lead": "Tell me what you need: a new product, a backend, a login, an app. I reply within 48h.",
     "statReply": "48h",
-    "statReplyLabel": "Reply time",
-    "statShipped": "03",
-    "statShippedLabel": "Products in production",
-    "sticker": "hello — remote, worldwide",
     "formTitle": "Talk to me ✱",
-    "backHome": "← Home",
     "form": {
       "name": "Name",
       "namePlaceholder": "Your name",
@@ -221,7 +171,6 @@
     "kicker": "Open source",
     "title": "Effects to steal.",
     "lead": "Isolated experiments in plain HTML, CSS and JS. Each one runs live here with the code beside it, ready to copy and use.",
-    "sticker": "copy freely",
     "liveDemo": "live demo",
     "fullscreen": "Open full screen",
     "copy": "Copy",
