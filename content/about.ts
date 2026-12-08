@@ -1,14 +1,12 @@
 import type { Localized } from "./localized";
 export const bio: Localized<string[]> = {
   pt: [
-    "Engenheiro de software. No trabalho vivo no ecossistema Salesforce: Apex no servidor, Lightning Web Components no cliente, e a disciplina que plataforma com deploy versionado exige.",
-    "Fora dele construo sistemas inteiros por conta própria: um core de identidade com OAuth próprio, um hub social em cima dele, um hub desktop com sandbox em Rust. Não são exercícios. São coisas que uso.",
-    "[PARÁGRAFO PESSOAL: o que te move, em 2 ou 3 frases.]",
+    "Engenheiro de software. No trabalho, vivo no ecossistema Salesforce: Apex no servidor, Lightning Web Components no cliente, e a disciplina que uma plataforma com deploy versionado exige.",
+    "Fora dele, construo sistemas inteiros por conta própria: um core de identidade com OAuth próprio, um hub social em cima dele, um hub desktop com sandbox em Rust. Não são exercícios. São coisas que uso.",
   ],
   en: [
     "Software engineer. At work I live in the Salesforce ecosystem: Apex on the server, Lightning Web Components on the client, and the discipline a platform with versioned deploys demands.",
-    "Outside of it I build whole systems on my own: an identity core with its own OAuth, a social hub on top of it, a desktop hub with a Rust sandbox. They are not exercises. They are things I use.",
-    "[PERSONAL PARAGRAPH: what drives you, in 2 or 3 sentences.]",
+    "Outside of it, I build whole systems on my own: an identity core with its own OAuth, a social hub on top of it, a desktop hub with a Rust sandbox. They are not exercises. They are things I use.",
   ],
 };
 
@@ -22,27 +20,7 @@ export type Experience = {
   stack: string[];
 };
 
-export const experience: Experience[] = [
-  {
-    role: { pt: "[CARGO ATUAL]", en: "[CURRENT ROLE]" },
-    company: "[EMPRESA]",
-    start: "[ANO]",
-    end: null,
-    summary: {
-      pt: "Apex, Lightning Web Components, integrações e automações em plataforma Salesforce. [UMA ENTREGA CONCRETA, DE PREFERÊNCIA COM NÚMERO]",
-      en: "Apex, Lightning Web Components, integrations and automation on the Salesforce platform. [ONE CONCRETE DELIVERY, IDEALLY WITH A NUMBER]",
-    },
-    stack: ["Apex", "LWC", "SOQL", "Flow"],
-  },
-  {
-    role: { pt: "[CARGO ANTERIOR]", en: "[PREVIOUS ROLE]" },
-    company: "[EMPRESA]",
-    start: "[ANO]",
-    end: "[ANO]",
-    summary: { pt: "[O QUE VOCÊ FAZIA AQUI.]", en: "[WHAT YOU DID HERE.]" },
-    stack: ["[STACK]"],
-  },
-];
+export const experience: Experience[] = [];
 
 export type StackGroup = { label: Localized<string>; items: string[] };
 
