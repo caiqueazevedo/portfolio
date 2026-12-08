@@ -59,30 +59,32 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      <section className="px-edge py-[clamp(48px,9vh,110px)]">
-        <h2 className="kicker">{t("experience")}</h2>
-        <ol className="mt-8 flex flex-col">
-          {experience.map((item, index) => (
-            <li
-              key={`${item.company}-${item.start}-${index}`}
-              className="border-ink/14 grid grid-cols-1 gap-4 border-t py-8 sm:grid-cols-[180px_minmax(0,1fr)] sm:gap-10"
-            >
-              <span className="micro text-faint">
-                {item.start} – {item.end ?? t("present")}
-              </span>
-              <div className="flex min-w-0 flex-col gap-3">
-                <h3 className="text-[clamp(1rem,1.6vw,1.375rem)] font-medium tracking-[0.06em] uppercase">
-                  {item.role[locale]} <span className="text-muted">· {item.company}</span>
-                </h3>
-                <p className="text-body max-w-[60ch] text-[0.875rem] leading-[1.6] text-pretty">
-                  {item.summary[locale]}
-                </p>
-                <p className="micro text-faint">{item.stack.join(" · ")}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </section>
+      {experience.length > 0 && (
+        <section className="px-edge py-[clamp(48px,9vh,110px)]">
+          <h2 className="kicker">{t("experience")}</h2>
+          <ol className="mt-8 flex flex-col">
+            {experience.map((item, index) => (
+              <li
+                key={`${item.company}-${item.start}-${index}`}
+                className="border-ink/14 grid grid-cols-1 gap-4 border-t py-8 sm:grid-cols-[180px_minmax(0,1fr)] sm:gap-10"
+              >
+                <span className="micro text-faint">
+                  {item.start} – {item.end ?? t("present")}
+                </span>
+                <div className="flex min-w-0 flex-col gap-3">
+                  <h3 className="text-[clamp(1rem,1.6vw,1.375rem)] font-medium tracking-[0.06em] uppercase">
+                    {item.role[locale]} <span className="text-muted">· {item.company}</span>
+                  </h3>
+                  <p className="text-body max-w-[60ch] text-[0.875rem] leading-[1.6] text-pretty">
+                    {item.summary[locale]}
+                  </p>
+                  <p className="micro text-faint">{item.stack.join(" · ")}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
 
       <section className="px-edge pb-[clamp(56px,10vh,120px)]">
         <h2 className="kicker">{t("stack")}</h2>

@@ -33,21 +33,21 @@ export const projects: Project[] = [
     slug: "zenid",
     name: "ZenID",
     summary: {
-      pt: 'Um provedor de identidade próprio: "Entrar com ZenID" com OAuth + PKCE, consentimento por item com revogação e governança de acesso por aplicação. É o login de todos os outros produtos.',
-      en: 'An identity provider of my own: "Sign in with ZenID" with OAuth + PKCE, per-item consent with revocation and per-app access governance. It is the login for every other product.',
+      pt: 'Um provedor de identidade próprio: "Entrar com ZenID" com OAuth + PKCE, consentimento por item com revogação e governança de acesso por aplicação. É o login do Pulse e do Watchtower.',
+      en: 'An identity provider of my own: "Sign in with ZenID" with OAuth + PKCE, per-item consent with revocation and per-app access governance. It is the login for Pulse and Watchtower.',
     },
     headline: {
       pt: "ZenID: um login que é seu, não alugado.",
-      en: "ZenID: a login you own, not rent.",
+      en: "ZenID: a login you own, not one you rent.",
     },
     lead: {
-      pt: "Provedor de identidade próprio com OAuth 2.0 + PKCE, consentimento por item com revogação e governança de acesso por aplicação. Hoje é a porta de entrada de todos os outros produtos.",
-      en: "A self-built identity provider with OAuth 2.0 + PKCE, per-item consent with revocation and per-app access governance. Today it is the front door of every other product.",
+      pt: "Provedor de identidade próprio com OAuth 2.0 + PKCE, consentimento por item com revogação e governança de acesso por aplicação. Hoje é a porta de entrada do Pulse e do Watchtower.",
+      en: "A self-built identity provider with OAuth 2.0 + PKCE, per-item consent with revocation and per-app access governance. Today it is the front door of Pulse and Watchtower.",
     },
     tags: { pt: ["Identidade", "Em produção"], en: ["Identity", "In production"] },
     stack: ["React 19", "Supabase", "Cloudflare Workers", "Expo"],
     status: "production",
-    years: "[ANO] – 2026",
+    years: "2026",
     role: { pt: "Produto, arquitetura e código", en: "Product, architecture and code" },
     surfaces: { pt: "Web · API · Android", en: "Web · API · Android" },
     liveUrl: "https://zenid.com.br",
@@ -72,8 +72,8 @@ export const projects: Project[] = [
       {
         heading: { pt: "Resultado", en: "Outcome" },
         body: {
-          pt: "Em produção em zenid.com.br. Pulse e Watchtower autenticam por ele hoje. [MÉTRICA: usuários / apps conectados / uptime] Nenhum segredo de aplicação vive no cliente.",
-          en: "In production at zenid.com.br. Pulse and Watchtower authenticate through it today. [METRIC: users / connected apps / uptime] No application secret lives on the client.",
+          pt: "Em produção em zenid.com.br. Pulse e Watchtower autenticam por ele hoje. Nenhum segredo de aplicação vive no cliente.",
+          en: "In production at zenid.com.br. Pulse and Watchtower authenticate through it today. No application secret lives on the client.",
         },
       },
     ],
@@ -121,8 +121,8 @@ export const projects: Project[] = [
       {
         heading: { pt: "Resultado", en: "Outcome" },
         body: {
-          pt: "Em uso diário. Credenciais nunca entram no sandbox. [MÉTRICA: apps hospedados / plugins]",
-          en: "In daily use. Credentials never enter the sandbox. [METRIC: hosted apps / plugins]",
+          pt: "Em uso diário. Credenciais nunca entram no sandbox.",
+          en: "In daily use. Credentials never enter the sandbox.",
         },
       },
     ],
@@ -170,8 +170,8 @@ export const projects: Project[] = [
       {
         heading: { pt: "Resultado", en: "Outcome" },
         body: {
-          pt: "Web, API e Android no ar hoje. [MÉTRICA: usuários / mensagens]",
-          en: "Web, API and Android live today. [METRIC: users / messages]",
+          pt: "Web, API e Android no ar hoje.",
+          en: "Web, API and Android live today.",
         },
       },
     ],
@@ -240,8 +240,8 @@ export const projects: Project[] = [
       {
         heading: { pt: "Abordagem", en: "Approach" },
         body: {
-          pt: "Chaves públicas de ingestão por aplicação com allowlist de origem, limite de payload e rate limit em KV. Painel autenticado pelo ZenID com allowlist de administradores e um token break-glass pra emergência.",
-          en: "Public per-app ingest keys with an origin allowlist, payload caps and KV rate limiting. A panel authenticated through ZenID with an admin allowlist and a break-glass token for emergencies.",
+          pt: "Chaves públicas de ingestão por aplicação com allowlist de origem, limite de payload e rate limit em KV. Painel autenticado pelo ZenID, com acesso restrito a administradores.",
+          en: "Public per-app ingest keys with an origin allowlist, payload caps and KV rate limiting. A panel authenticated through ZenID, restricted to administrators.",
         },
       },
     ],
